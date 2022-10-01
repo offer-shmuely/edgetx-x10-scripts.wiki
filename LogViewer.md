@@ -1,7 +1,6 @@
 # LogViewer
 
 ![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
-
 ![image](https://user-images.githubusercontent.com/7026911/193409795-38f96602-be4c-4395-95a3-c46852767fae.png)
 
 
@@ -9,6 +8,11 @@
 # Manual
 ### Description
 The LogViewer read and present up to 4 columns from a specific log files that already written by the radio to /LOGS folder on the sd-card
+
+### Note
+* Original Author: Herman Kruisman (RealTadango) (original version: https://raw.githubusercontent.com/RealTadango/FrSky/master/OpenTX/LView/LView.lua)
+* Current Author: Offer Shmuely
+* Date: 2022
 
 ***
 
