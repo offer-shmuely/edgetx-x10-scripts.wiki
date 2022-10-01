@@ -8,7 +8,7 @@
 ***
 # Manual
 ### Description
-The LogViewer can read and present up to 4 coulmns from a specific log files that already written by the radio to /LOGS folder on the sd-card
+The LogViewer read and present up to 4 columns from a specific log files that already written by the radio to /LOGS folder on the sd-card
 
 ***
 
