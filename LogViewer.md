@@ -7,29 +7,30 @@
 
 ***
 # Manual
-## Description
+### Description
 The LogViewer can read and present up to 4 coulmns from a specific log files that already written by the radio to /LOGS folder on the sd-card
-
-## Controlling the graph
-* Zoom - Elevator (Right Stick up/down) 
-* Scroll right left - Aileron (Right Stick right/left) 
-* Move cursor - Ruder (Left Stick right/left) 
 
 ***
 
-## Selecting log files
+### Selecting log files
 ![image](https://user-images.githubusercontent.com/7026911/193409667-75e314ab-06cb-4136-a18f-88647755c755.png)
 
 ### Filtering by model or date
 ![image](https://user-images.githubusercontent.com/7026911/193409686-4fff1c25-229a-419e-8a2a-e64e703a4fc2.png)
 
 
-## Selecting sensors
+### Selecting sensors
 ![image](https://user-images.githubusercontent.com/7026911/193409707-1020eebe-f2af-4d83-b0a9-a138aad4aca3.png)
 
-
+### Analyzing log file full data 
 ![image](https://user-images.githubusercontent.com/7026911/193409719-bd1b2f27-ad19-452b-b042-bba85822a5c1.png)
 
 
-![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
 
+
+### Controlling the graph
+* Zoom - Elevator (Right Stick up/down) 
+* Scroll right left - Aileron (Right Stick right/left) 
+* Move cursor - Ruder (Left Stick right/left) 
+
+![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
