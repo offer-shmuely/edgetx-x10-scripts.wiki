@@ -1,0 +1,26 @@
+# LogViewer
+
+![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
+
+![image](https://user-images.githubusercontent.com/7026911/193409795-38f96602-be4c-4395-95a3-c46852767fae.png)
+
+
+***
+
+
+## Selecting log files
+![image](https://user-images.githubusercontent.com/7026911/193409667-75e314ab-06cb-4136-a18f-88647755c755.png)
+
+### Filtering by model or date
+![image](https://user-images.githubusercontent.com/7026911/193409686-4fff1c25-229a-419e-8a2a-e64e703a4fc2.png)
+
+
+## Selecting sensors
+![image](https://user-images.githubusercontent.com/7026911/193409707-1020eebe-f2af-4d83-b0a9-a138aad4aca3.png)
+
+
+![image](https://user-images.githubusercontent.com/7026911/193409719-bd1b2f27-ad19-452b-b042-bba85822a5c1.png)
+
+
+![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
+
