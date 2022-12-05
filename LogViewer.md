@@ -16,7 +16,7 @@ The LogViewer read and present up to 4 columns from a specific log files that al
 
 ### Installing
 * copy file: /SCRIPTS/TOOLS/LogViewer.lua
-* copy dir: /SCRIPTS/TOOLS/LogViewer
+* copy dir (dir with **all** files): /SCRIPTS/TOOLS/LogViewer
 
 ***
 
