@@ -23,6 +23,18 @@ The LogViewer read and present up to 4 columns from a specific log files that al
 ***
 
 ### Selecting log files
+Note:
+
+This logviewer show only log with data, usable data, there is no point to show a graph of straight lines.
+<br>
+To that it use the following techniques:
+
+* ignore short log file (less than 60 second)
+* ignore log file that all the telemetry was without any change, 
+* when showing the graph itself, ignoring specific sensors/switches that did not changed their value during the flight
+
+
+
 ![image](https://user-images.githubusercontent.com/7026911/193409667-75e314ab-06cb-4136-a18f-88647755c755.png)
 
 ### Filtering by model or date
