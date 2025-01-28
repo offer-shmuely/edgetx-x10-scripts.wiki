@@ -2,7 +2,7 @@ Welcome to the edgetx-x10-scripts wiki!
 
 ***
 
-## [Log Viewer for EdgeTx](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/LogViewer)
+### [Log Viewer for EdgeTx](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/LogViewer)
 
 ![image](https://user-images.githubusercontent.com/7026911/193409739-346562ec-468c-431b-8e8c-8d23222de9a7.png)
 
@@ -15,7 +15,7 @@ Welcome to the edgetx-x10-scripts wiki!
 
 ---
 
-## [RF2_touch (Rotorflight2 configurator by Touch) ](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/RF2_touch)
+### [RF2_touch (Rotorflight2 configurator by Touch) ](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/RF2_touch)
 
 ![image](https://github.com/user-attachments/assets/d35588e6-49db-4ade-90d1-4ddf9436015f)
 
@@ -24,7 +24,7 @@ Welcome to the edgetx-x10-scripts wiki!
 ![image](https://github.com/user-attachments/assets/9b7d14a6-01f7-422a-9b83-69d5ebb2f538)
 
 ---
-### [model locator by rssi](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/Model-Locator-by-RSSI)
+### [Model Locator by RSSI](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/Model-Locator-by-RSSI)
 
 ![image](https://github.com/user-attachments/assets/ea45ad52-20cf-4842-badb-55c45486a39a)
 
