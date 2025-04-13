@@ -16,12 +16,8 @@ Welcome to the edgetx-x10-scripts wiki!
 ---
 
 ### [RF2_touch (Rotorflight2 configurator by Touch) ](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/RF2_touch)
+moved to: https://github.com/offer-shmuely/rf2-suite-edgeTx/wiki/RF_touch#rates
 
-![image](https://github.com/user-attachments/assets/d35588e6-49db-4ade-90d1-4ddf9436015f)
-
-![image](https://github.com/user-attachments/assets/ee32ccb0-2953-4f90-b4d2-7ce2128f215a)
-
-![image](https://github.com/user-attachments/assets/9b7d14a6-01f7-422a-9b83-69d5ebb2f538)
 
 ---
 ### [Model Locator by RSSI](https://github.com/offer-shmuely/edgetx-x10-scripts/wiki/Model-Locator-by-RSSI)
