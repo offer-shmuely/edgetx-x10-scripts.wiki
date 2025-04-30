@@ -22,7 +22,7 @@ The widget also  display the RSSI in a visible colorized bar (0-100%)
 
 Selected from TOOLS menu
 
-![image](https://user-images.githubusercontent.com/7026911/180660168-865e7438-cece-448d-bfad-50f081ced1de.png)
+![image](https://github.com/user-attachments/assets/9cfe1b2e-85b0-4d11-96a6-267d89f5c98f)
 
 Minimal RSSI
 
@@ -38,6 +38,17 @@ almost there
 ![image](https://user-images.githubusercontent.com/7026911/180660240-49848b83-5f7b-40a2-922e-8c67ac3a665d.png)
 
 
+
+
 here it is
 
 ![image](https://user-images.githubusercontent.com/7026911/180660253-ab72037f-2a20-4d94-b5f5-3aa92c44184a.png)
+
+---
+
+## on ELRS it show additional info
+
+![image](https://github.com/user-attachments/assets/ea45ad52-20cf-4842-badb-55c45486a39a)
+
+
+![image](https://github.com/user-attachments/assets/52123f26-4c06-43d6-8c7b-8bef9c6d7a7d)
