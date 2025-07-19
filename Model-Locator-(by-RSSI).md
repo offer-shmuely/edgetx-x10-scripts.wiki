@@ -24,16 +24,15 @@ Selected from TOOLS menu
 
 ![image](https://github.com/user-attachments/assets/9cfe1b2e-85b0-4d11-96a6-267d89f5c98f)
 
-Minimal RSSI
-<img width="494" height="300" alt="image" src="https://github.com/user-attachments/assets/92222f88-f2ac-4c60-b9b1-c3f44607dd51" />
-
-
-
-a little higher
-<img width="505" height="318" alt="image" src="https://github.com/user-attachments/assets/81c6e446-53f8-4bf0-8971-f8196271b745" />
-
-almost there
-<img width="490" height="285" alt="image" src="https://github.com/user-attachments/assets/e01add14-c1da-4140-965f-e4e7c43bbb12" />
+#### Reception level view
+<img width="491" height="269" alt="image" src="https://github.com/user-attachments/assets/d7ab00e3-3082-46b0-b01a-7dd9c960030f" />
+<br>
+<img width="488" height="286" alt="image" src="https://github.com/user-attachments/assets/d3351060-059c-4be3-aa4b-e1a539e1fbab" />
+<br>
+<img width="489" height="283" alt="image" src="https://github.com/user-attachments/assets/e195d863-bb30-4350-9abb-a8bb02416a47" />
+<br>
+<img width="488" height="285" alt="image" src="https://github.com/user-attachments/assets/076e09d4-9ef3-4240-a728-72d85815e9db" />
+<br>
 
 
 
@@ -42,9 +41,7 @@ almost there
 ## on ELRS you need to change the power to 25mw
 
 <br>
-<img width="655" height="325" alt="image" src="https://github.com/user-attachments/assets/aa6e49f6-0af5-4bd6-bba1-542f640f7250" />
-<br>
-<img width="663" height="298" alt="image" src="https://github.com/user-attachments/assets/bd3ea000-ec11-4a61-89b3-6b5d2b5c9768" />
+<img width="487" height="282" alt="image" src="https://github.com/user-attachments/assets/c05fd779-7736-4e78-ba4c-573e83543ac5" />
 <br>
 
 ## Script options
