@@ -37,25 +37,21 @@ almost there
 
 
 
-
-here it is
-
-![image](https://user-images.githubusercontent.com/7026911/180660253-ab72037f-2a20-4d94-b5f5-3aa92c44184a.png)
-
 ---
 
-## on ELRS it show additional info
+## on ELRS you need to change the power to 25mw
 
-![image](https://github.com/user-attachments/assets/ea45ad52-20cf-4842-badb-55c45486a39a)
-
-
-![image](https://github.com/user-attachments/assets/52123f26-4c06-43d6-8c7b-8bef9c6d7a7d)
 <br>
 <img width="655" height="325" alt="image" src="https://github.com/user-attachments/assets/aa6e49f6-0af5-4bd6-bba1-542f640f7250" />
 <br>
-<img width="491" height="275" alt="image" src="https://github.com/user-attachments/assets/103ef90f-d749-4d45-8528-d923ccbac0d3" />
-<br>
 <img width="663" height="298" alt="image" src="https://github.com/user-attachments/assets/bd3ea000-ec11-4a61-89b3-6b5d2b5c9768" />
 <br>
+
+## Script options
+<img width="491" height="275" alt="image" src="https://github.com/user-attachments/assets/103ef90f-d749-4d45-8528-d923ccbac0d3" />
+<br>
+<br>
+
+## When signal is not found
 <img width="490" height="277" alt="image" src="https://github.com/user-attachments/assets/a911d8bf-0f74-4d44-876c-7221bec70a2c" />
 <br>
